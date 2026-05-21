@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Заказ</title>
+
+    <link rel="stylesheet"
+    href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+
+        <h1>Computer Shop</h1>
+
+        <nav>
+            <a href="index.html">
+                Главная
+            </a>
+
+            <a href="catalog.html">
+                Каталог
+            </a>
+
+            <a href="order.html">
+                Заказ
+            </a>
+        </nav>
+
+    </div>
+</header>
+
+<section class="order">
+
+    <h2>Оформление заказа</h2>
+
+    <div class="selected-product">
+
+        <h3>
+            Выбранный компьютер:
+        </h3>
+
+        <p id="selectedComputer">
+            Нет выбранного товара
+        </p>
+
+    </div>
+
+    <form id="orderForm">
+
+        <input
+        type="text"
+        id="name"
+        placeholder="Ваше имя">
+
+        <input
+        type="text"
+        id="phone"
+        placeholder="Телефон">
+
+        <input
+        type="text"
+        id="address"
+        placeholder="Адрес доставки">
+
+        <button type="submit">
+            Оформить заказ
+        </button>
+
+    </form>
+
+    <p id="message"></p>
+
+</section>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
